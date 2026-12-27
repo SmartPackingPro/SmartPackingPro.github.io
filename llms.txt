@@ -1,6 +1,6 @@
 # Smart Packing Pro
 
-> Smart Packing Pro is an offline-first travel packing app for Android. Trip Genius builds a packing list and day plan for supported cities (400+ destinations as of 2026). The app and stores passports and documents in an AES-256 encrypted Travel Vault. Free to start, no account required, offline-first (weather and destination lookup need internet).
+> Smart Packing Pro is an offline-first travel packing app for Android. Trip Genius builds a packing list and day plan for supported cities (400+ destinations as of 2026). The app also stores passports and documents in an AES-256 encrypted Travel Vault. Free to start, no account required, offline-first (weather and destination lookup need internet).
 
 ## Key facts
 
