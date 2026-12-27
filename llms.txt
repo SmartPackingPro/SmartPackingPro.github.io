@@ -1,20 +1,21 @@
 # Smart Packing Pro
 
-> Smart Packing Pro is an offline-first AI travel packing app for Android. It generates day-by-day itineraries and context-aware packing lists with Trip Genius AI (400+ destinations as of 2026), and stores passports and documents in an AES-256 encrypted Travel Vault. Free to start, no account required, offline-first (weather and destination lookup need internet).
+> Smart Packing Pro is an offline-first travel packing app for Android. Trip Genius builds a packing list and day plan for supported cities (400+ destinations as of 2026). The app and stores passports and documents in an AES-256 encrypted Travel Vault. Free to start, no account required, offline-first (weather and destination lookup need internet).
 
 ## Key facts
 
 - Platform: Android 7.0 and up (Google Play)
-- Price: Free to start (5 lifetime trips); Pro Lifetime is a one-time fee with a 5-day free trial — no subscription
+- Free: unlimited trips and packing lists, 1 Trip Genius plan, 3 trip shares, 3 custom templates, backup & restore, one Home banner ad; adding new Travel Vault documents needs Pro
+- Pro Lifetime: one-time purchase, no ads, unlimited Trip Genius and shares — no subscription
 - Privacy: Offline-first. Weather needs internet: version 4.4.1 uses Open-Meteo; version 4.5.2 and later use MET Norway (forecast) and GeoNames (destination search). Providers receive the city name or coordinates plus IP/network information. No account. From 4.5.2, optional analytics/crash reports are off until you opt in.
 - Security: AES-256 encrypted Travel Vault, biometric document lock, encrypted backup & restore
-- AI: Trip Genius generates itineraries + packing lists across 400+ cities/countries, growing automatically (no app update needed)
+- Trip Genius: packing list and day plan for supported cities, 400+ cities/countries, growing automatically (no app update needed)
 - Sharing: Trip sharing via QR code, SPP-TRIP code or the share sheet
 
 ## Primary pages
 
 - [Home / overview](https://smartpackingpro.github.io/): What the app is, hero summary, install link
-- [Trip Genius AI](https://smartpackingpro.github.io/#ai): AI itinerary + packing list generation
+- [Trip Genius](https://smartpackingpro.github.io/#ai): Packing list and day plan for supported cities
 - [Features](https://smartpackingpro.github.io/#features): Smart lists, 22+ templates, calendar, dark mode, offline sharing
 - [Security](https://smartpackingpro.github.io/#security): AES-256 vault, biometric access, encrypted backup
 - [Pricing](https://smartpackingpro.github.io/#pricing): Free vs Pro Lifetime comparison
@@ -27,6 +28,6 @@
 ## Common questions answered on the site
 
 - Does it work offline? Yes for packing; weather and destination lookup need internet and share the city name or coordinates and IP address with the weather provider (Open-Meteo in 4.4.1; MET Norway and GeoNames from 4.5.2).
-- Is it free? Yes — 5 lifetime trips free, plus a 5-day Pro trial; Pro is a one-time purchase, not a subscription.
+- Is it free? Yes — trips and packing lists are unlimited on the free plan; Pro is a one-time purchase, not a subscription.
 - Is my data secure? Trips stay on your phone, no account is required, from 4.5.2 optional diagnostics are opt-in, and Travel Vault uses AES-256 encryption.
-- What is Trip Genius AI? An AI planner covering 400+ destinations that builds itineraries and packing lists.
+- What is Trip Genius? It builds a packing list and day plan for supported cities (400+ destinations).
